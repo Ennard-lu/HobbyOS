@@ -1,0 +1,6 @@
+[submodule "3rdparty/opensbi"]
+	path = 3rdparty/opensbi
+	url = https://github.com/riscv-software-src/opensbi.git
+[submodule "3rdparty/u-boot"]
+	path = 3rdparty/u-boot
+	url = https://github.com/u-boot/u-boot.git
